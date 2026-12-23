@@ -1,0 +1,20 @@
+{
+  "name": "redis-token-bucket",
+  "version": "1.0.0",
+  "description": "Token bucket rate limiter on Redis with an atomic Lua script, plus a Fastify hook. Correct across many app servers.",
+  "type": "module",
+  "scripts": {
+    "test": "node --import tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "fastify": "^5.12.10",
+    "ioredis": "^6.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
